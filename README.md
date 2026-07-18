@@ -11,8 +11,7 @@ import numpy as np
 import matplotlib.pyplot as plt
 import seaborn as sns
 ```
-All these libraries are pre-installed on Colab. If working locally instead, run:
-```bash
+
 pip install pandas numpy matplotlib seaborn
 ```
 
@@ -25,8 +24,8 @@ You need a **messy, real-world-ish dataset** (missing values + duplicates + inco
 **Option A — Reuse your existing retail e-commerce dataset.** You already built a full cleaning → EDA → visualization pipeline on a synthetic Indian retail dataset — that already matches this exact task scope. Just re-run/tidy that code under this new project structure. Fastest path.
 
 **Option B — Pick a fresh one from Kaggle** (common choices interns use for this exact task set):
-- Titanic dataset — https://www.kaggle.com/datasets/yasserh/titanic-dataset
-- Superstore Sales — https://www.kaggle.com/datasets/vivek468/superstore-dataset-final
+- Titanic dataset — "C:\Users\SIVA PRASAD\Downloads\Titanic-Dataset.csv"
+- Superstore Sales — "C:\Users\SIVA PRASAD\Downloads\Sample - Superstore.csv.zip"
 - Any Indian retail/sales dataset (fits your niche better for job-market relevance)
 
 Download the CSV, upload it to Colab (folder icon on the left → upload), rename the path in the code below.
@@ -189,24 +188,9 @@ git branch -M main
 git remote add origin https://github.com/hemanthsri879/data-science-level1.git
 git push -u origin main
 ```
-
 ---
-
-## Step 7: Post on LinkedIn
-
-Use the **"Completed all 3 tasks"** post draft from earlier. Before posting:
-- [ ] Replace `[add your GitHub link]` with your actual repo URL
-- [ ] Attach 1-2 of your saved `.png` charts as images
-- [ ] Tag the company page if this is a formal internship program
-- [ ] Post, then engage with any comments within the first hour (helps reach)
-
----
-
 ## Total time estimate
 - Cleaning: 20-30 min
 - EDA: 30-40 min
 - Visualization: 20-30 min
 - GitHub + README: 20 min
-- LinkedIn post: 10 min
-
-**~2 hours total** if using a familiar dataset, more if exploring a new one.
