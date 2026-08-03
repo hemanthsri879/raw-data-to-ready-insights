@@ -177,11 +177,3 @@ Python, pandas, matplotlib, seaborn
 ```
 
 ---
-
-
----
-## Total time estimate
-- Cleaning: 20-30 min
-- EDA: 30-40 min
-- Visualization: 20-30 min
-- GitHub + README: 20 min
