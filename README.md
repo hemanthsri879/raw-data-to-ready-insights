@@ -1,10 +1,11 @@
-# raw-data-to-ready-insights
+# Raw-Data-To-Ready-Insights
 From raw data to ready insights — a beginner-friendly data cleaning, exploratory data analysis (EDA), and visualization pipeline built with Python, pandas, matplotlib, and seaborn. Covers handling missing values, duplicates, inconsistent formats, and building clear visual insights.
-# Data Science Internship – Level 1 (Basic)
 
-Covers all 3 tasks: **Data Cleaning → EDA → Data Visualization → GitHub → LinkedIn**
+# Data Science Internship Tasks
 
-## Step 0: Set Up Your Environment 
+Covers all 3 tasks: **Data Cleaning → EDA → Data Visualization **
+
+## Set up Environment 
 ```python
 import pandas as pd
 import numpy as np
@@ -17,26 +18,24 @@ pip install pandas numpy matplotlib seaborn
 
 ---
 
-## Step 1: Get a Dataset (10 min)
+## Get a Dataset 
 
 You need a **messy, real-world-ish dataset** (missing values + duplicates + inconsistent formats).
 
 **Option A — Reuse your existing retail e-commerce dataset.** You already built a full cleaning → EDA → visualization pipeline on a synthetic Indian retail dataset — that already matches this exact task scope. Just re-run/tidy that code under this new project structure. Fastest path.
 
-**Option B — Pick a fresh one from Kaggle** (common choices interns use for this exact task set):
+**Option B — Pick a fresh one from Kaggle** :
+
 - Titanic dataset — "C:\Users\SIVA PRASAD\Downloads\Titanic-Dataset.csv"
 - Superstore Sales — "C:\Users\SIVA PRASAD\Downloads\Sample - Superstore.csv.zip"
-- Any Indian retail/sales dataset (fits your niche better for job-market relevance)
-
-Download the CSV, upload it to Colab (folder icon on the left → upload), rename the path in the code below.
-
+- Any Indian retail/sales dataset 
 ---
 
-## Step 2: Task 1 — Data Cleaning & Preprocessing
+## Task 1 — Data Cleaning & Preprocessing
 
 ```python
 # Load the dataset
-df = pd.read_csv('your_dataset.csv')
+df = pd.read_csv('dataset.csv')
 
 # First look
 print(df.shape)
@@ -66,11 +65,9 @@ print(f"Removed {before - len(df)} duplicate rows")
 df.to_csv('cleaned_dataset.csv', index=False)
 ```
 
-**What to note down for your README:** how many missing values you found, how you handled them, how many duplicates you removed.
-
 ---
 
-## Step 3: Task 2 — Exploratory Data Analysis (EDA)
+## Task 2 — Exploratory Data Analysis (EDA)
 
 ```python
 df = pd.read_csv('cleaned_dataset.csv')
@@ -106,11 +103,9 @@ plt.savefig('correlation_heatmap.png')
 plt.show()
 ```
 
-**What to note down:** 2-3 real patterns you found (e.g. "X and Y are strongly correlated", "most values cluster around Z").
-
 ---
 
-## Step 4: Task 3 — Data Visualization
+## Task 3 — Data Visualization
 
 ```python
 # Bar plot
@@ -136,13 +131,8 @@ plt.savefig('scatter_plot.png')
 plt.show()
 ```
 
-Keep the `.png` files — you'll attach these to your LinkedIn post and GitHub README.
-
 ---
-
-## Step 5: Organize Your GitHub Repo
-
-Suggested structure:
+ # Suggested structure:
 ```
 data-science-level1/
 ├── README.md
@@ -159,7 +149,7 @@ data-science-level1/
 
 README.md template:
 ```markdown
-# Data Science Internship — Level 1 (Basic)
+# Data Science Internship Task 
 
 ## Task 1: Data Cleaning & Preprocessing
 - Dataset: [name/source/link]
