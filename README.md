@@ -178,16 +178,7 @@ Python, pandas, matplotlib, seaborn
 
 ---
 
-## Step 6: Push to GitHub
 
-```bash
-git init
-git add .
-git commit -m "Level 1: Data cleaning, EDA, and visualization tasks"
-git branch -M main
-git remote add origin https://github.com/hemanthsri879/data-science-level1.git
-git push -u origin main
-```
 ---
 ## Total time estimate
 - Cleaning: 20-30 min
