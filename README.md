@@ -3,18 +3,15 @@ From raw data to ready insights — a beginner-friendly data cleaning, explorato
 
 # Data Science Internship Tasks
 
-Covers all 3 tasks: **Data Cleaning → EDA → Data Visualization **
+Covers all 3 tasks: **Data Cleaning → EDA → Data Visualization**
 
 ## Set up Environment 
-```python
 import pandas as pd
 import numpy as np
 import matplotlib.pyplot as plt
 import seaborn as sns
-```
 
 pip install pandas numpy matplotlib seaborn
-```
 
 ---
 
@@ -22,9 +19,8 @@ pip install pandas numpy matplotlib seaborn
 
 You need a **messy, real-world-ish dataset** (missing values + duplicates + inconsistent formats).
 
-**Option A — Reuse your existing retail e-commerce dataset.** You already built a full cleaning → EDA → visualization pipeline on a synthetic Indian retail dataset — that already matches this exact task scope. Just re-run/tidy that code under this new project structure. Fastest path.
-
-**Option B — Pick a fresh one from Kaggle** :
+**Option A — Reuse your existing retail e-commerce dataset**
+**Option B — Pick a fresh one from Kaggle** 
 
 - Titanic dataset — "C:\Users\SIVA PRASAD\Downloads\Titanic-Dataset.csv"
 - Superstore Sales — "C:\Users\SIVA PRASAD\Downloads\Sample - Superstore.csv.zip"
@@ -33,7 +29,6 @@ You need a **messy, real-world-ish dataset** (missing values + duplicates + inco
 
 ## Task 1 — Data Cleaning & Preprocessing
 
-```python
 # Load the dataset
 df = pd.read_csv('dataset.csv')
 
@@ -63,13 +58,11 @@ print(f"Removed {before - len(df)} duplicate rows")
 
 # Save cleaned version
 df.to_csv('cleaned_dataset.csv', index=False)
-```
 
 ---
 
 ## Task 2 — Exploratory Data Analysis (EDA)
 
-```python
 df = pd.read_csv('cleaned_dataset.csv')
 
 # Summary statistics
@@ -101,13 +94,11 @@ sns.heatmap(corr, annot=True, cmap='coolwarm')
 plt.title('Correlation Heatmap')
 plt.savefig('correlation_heatmap.png')
 plt.show()
-```
 
 ---
 
 ## Task 3 — Data Visualization
 
-```python
 # Bar plot
 df['category_column'].value_counts().plot(kind='bar', color='teal')
 plt.title('Count by Category')
@@ -133,7 +124,7 @@ plt.show()
 
 ---
  # Suggested structure:
-```
+
 data-science-level1/
 ├── README.md
 ├── dataset/
@@ -148,22 +139,22 @@ data-science-level1/
 ```
 
 README.md template:
-```markdown
+
 # Data Science Internship Task 
 
 ## Task 1: Data Cleaning & Preprocessing
-- Dataset: [name/source/link]
-- Missing values handled: [method used]
-- Duplicates removed: [count]
+- Dataset
+- Missing values handled
+- Duplicates removed
 
 ## Task 2: Exploratory Data Analysis
-- Key findings: [2-3 bullet points]
+- Key findings
 
 ## Task 3: Data Visualization
 - Charts created: bar plot, line chart, scatter plot
 
 ## Tools
 Python, pandas, matplotlib, seaborn
-```
+
 
 ---
